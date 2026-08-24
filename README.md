@@ -217,18 +217,6 @@ Potential improvements include:
 
 ## 👨‍💻 Author
 
-**Rahul MV**
+**Rahul M**
 
-Aspiring Data Analyst | AI/ML Enthusiast
-
----
-
-## ⭐ If You Like This Project
-
-If you find this project useful, consider giving the repository a ⭐ on GitHub.
-
----
-
-### 📜 License
-
-This project is created for **educational and portfolio purposes**.
+Aspiring Data Analyst 
